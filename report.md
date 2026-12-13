@@ -35,3 +35,16 @@ date: 13-12-2026
 У цій частині створювалися синтетичні задачі для трейну: 120 на округлення, 120 на D-Mul1 ,й 60 на масу (в промптингу і fine-tuning вони мали низькі значення). Задачі створювалися на основі train. Потім навчила модельку ще раз, вже додавши до старих новостворені (загалом вийшло 1062 приклади).  Аналогічно, як і раніше, вчитель розв’язував, а потім voting на сhain-of-thought, tool use і fine-tuning. Отож accuracy тут 0.977, а з додаванням правила по НСД 0.98( в задачах на НСД, якщо 3 відповіді різні, то береться відповідь коду, бо рахується вбудованою ф-цією).
 
 По каглу: починала сабмітити з 2-го варіанту сhain-of-thought та fine-tuning з вчителем -> 0.88295 і 0.93820, найкращими вийшли оновлене голосування більшістю (0.97003) та початкове (0.96348). [Модель на HF](https://huggingface.co/DarynaHor/MamayLM-4B-ukr-school-math-lora)
+
+### Appendix:
+
+![Accuracy Mamay по скілах (zero-shot, сhain-of-thought 2варіанти)](images/pr_skills.jpg)
+
+![Accuracy Mamay по скілах (тули](images/tool_skills.jpg)
+
+![Accuracy на val Gemma і Mamay](images/gemma_mamay.jpg)
+
+![Категорії помилок Mamay на val](images/errors.jpg)
+
+![Топ помилок](images/top_errors.jpg)
+
