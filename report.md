@@ -1,5 +1,5 @@
 ---
-title: Homework 3 -- Your Title Here
+title: Homework 4
 author: Daryna Horetska
 course: Artificial Intelligence · UCU
 date: 13-12-2026
